@@ -43,7 +43,7 @@ export default defineConfig(({mode}) => ({
   define: {
     /*
       JupyterLab's packages are built for webpack and read globals it
-      provides. The same three are defined in `@datalayer/jupyter-lexical`'s
+      provides. The same three are defined in `@datalayer/docs`'s
       own Vite config, which is where the editor in this example comes from.
     */
     global: 'globalThis',
@@ -54,7 +54,7 @@ export default defineConfig(({mode}) => ({
     alias: [
       // The example runs the binding from its source, not from `lib`: it is
       // there to develop the binding, and a change should show without a
-      // build in between. jupyter-lexical's own import of the package lands
+      // build in between. @datalayer/docs's own import of the package lands
       // here too, so the page holds one copy. Consumers still get `lib`.
       {
         find: /^@datalayer\/lexical-loro$/,
@@ -65,7 +65,7 @@ export default defineConfig(({mode}) => ({
         node_modules" — `@import '~react-toastify/…'` in
         `@jupyterlab/apputils-extension`. Vite's CSS pipeline reads that as a
         relative path and fails on it. The example reaches those styles through
-        `@datalayer/jupyter-lexical`, whose own Vite config strips the prefix
+        `@datalayer/docs`, whose own Vite config strips the prefix
         the same way.
       */
       {find: /^~(.*)$/, replacement: '$1'},
@@ -94,7 +94,7 @@ export default defineConfig(({mode}) => ({
   plugins: [
     /*
       Two shapes of import that reach this example through
-      `@datalayer/jupyter-lexical`, and that Vite does not know on its own.
+      `@datalayer/docs`, and that Vite does not know on its own.
       Both are handled the same way in that package's own config.
     */
     {
