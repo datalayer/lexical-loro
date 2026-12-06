@@ -12,11 +12,11 @@
 /**
  * This package's own example: one document, two panes, Loro between them.
  *
- * The editor is `@datalayer/jupyter-lexical`'s — its plugins, its nodes, its
+ * The editor is `@datalayer/docs`'s — its plugins, its nodes, its
  * Primer theming — and what this package adds is underneath it: the Loro
  * binding the editor reaches through `collaboration`. The example used to be
  * the Lexical playground vendored whole, some 46,000 lines of plugins, nodes
- * and UI that had drifted from the copies in jupyter-lexical; none of it was
+ * and UI that had drifted from the copies in @datalayer/docs; none of it was
  * what this package is for.
  *
  * Open it twice, or leave the second pane on, and type in either.
@@ -32,7 +32,7 @@
 import type { JSX } from 'react';
 import { useMemo } from 'react';
 import { Box, Heading, Text } from '@primer/react';
-import { Editor, LexicalProvider } from '@datalayer/jupyter-lexical';
+import { Editor, LexicalProvider } from '@datalayer/docs';
 import {
   CollaborationContext,
   type CollaborationContextType,

@@ -13,7 +13,7 @@
  * The example's entry point.
  *
  * Mounts {@link LoroExample} inside Primer's theme provider. The editor and
- * everything around it come from `@datalayer/jupyter-lexical`, which brings
+ * everything around it come from `@datalayer/docs`, which brings
  * its own plugins, nodes and styles — so there is nothing to set up here
  * beyond a root and a theme.
  *
@@ -24,16 +24,16 @@
   Prism, before anything that highlights code.
 
   `@lexical/code` reads `window.Prism` at import time, so this has to come
-  first — the same import `@datalayer/jupyter-lexical`'s own examples make.
+  first — the same import `@datalayer/docs`'s own examples make.
 */
 import '@datalayer/jupyter-react/lib/css/PrismCss';
 
 /*
   The editor's own styles: the theme classes, the toolbar, the debug tree
-  view. jupyter-lexical's examples import them the same way; without them
+  view. @datalayer/docs's examples import them the same way; without them
   the page is bare text.
 */
-import '@datalayer/jupyter-lexical/style/index.css';
+import '@datalayer/docs/style/index.css';
 
 import { createRoot } from 'react-dom/client';
 import { DatalayerThemeProvider } from '@datalayer/primer-addons';
